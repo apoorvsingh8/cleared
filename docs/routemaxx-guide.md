@@ -2,7 +2,16 @@
 
 [Back to the Cleared README](../README.md)
 
-RouteMaxx is a PRO feature that builds one-way journeys through hubs near your departure airport, near your destination, or both. This guide plans San Francisco (SFO) to Zurich (ZRH). All prices, points and times below are invented for practice, not live fares.
+RouteMaxx searches multiple airlines and programs, then joins separate one-way tickets through departure hubs, arrival hubs, or both. The PRO label in the app does not mean a paywall.
+
+For a trip from San Francisco to Zurich, you might find a business award to Frankfurt for 80,000 points plus $200 in fees. Add a $150 cash flight to Zurich and the journey costs **80,000 points plus $350**. Compare the total with a single ticket to Zurich.
+
+- **Quota.** More hubs, cabins and payment types can mean more provider requests. Start with one hub.
+- **Connections.** If a delay causes you to miss a separately ticketed flight, you may have to buy a replacement. Allow time to collect bags, recheck and clear any border controls.
+
+Live cash needs SerpApi and live awards need Seats.aero, so connect both in [Settings](settings.md) for mixed journeys. For a simpler comparison, use [Route search](flight-search.md).
+
+Prices, points and times in this walkthrough are examples.
 
 ![RouteMaxx departure and arrival hub settings](routemaxx.png)
 

@@ -1,6 +1,8 @@
 # Getting started with Cleared
 
-Cleared is a self-hosted, single-user research tool for United upgrade inventory and bookable flights. It never books flights, requests upgrades, or transfers points. See the [README](../README.md) for an overview.
+Cleared is a self-hosted, single-user search tool that compares cash fares and award flights across airlines and loyalty programs. [RouteMaxx](routemaxx-guide.md) extends that search by building journeys through hubs you choose.
+
+General search needs no United account or CSV file. United tools are optional. Cleared never books flights, requests upgrades, or transfers points. See the [README](../README.md) for an overview.
 
 ## Install and run
 
@@ -49,7 +51,36 @@ Then start Cleared:
 docker compose up --build
 ```
 
-## Exercise: import your first inventory CSV
+## Compare cash fares and award flights
+
+1. Open **Settings** and connect the providers you need, using the [setup guide](settings.md). Live cash fares need SerpApi. Live awards need Seats.aero. A full comparison needs both.
+2. Open **Search → Route** and choose **Both**, or choose **Cash** or **Award** if you connected one provider.
+3. Enter `SFO`, `ZRH`, your date and cabin. Leave program restrictions off to compare across programs.
+4. Run the search. Check the route, date and data age in **Results**.
+5. Compare the cash price with the points plus fees, then confirm the offer with the airline or program.
+
+See the [flight search guide](flight-search.md) for filters and search modes.
+
+## Try RouteMaxx
+
+1. Open **RouteMaxx**. Enter `SFO`, `ZRH` and your departure date.
+2. Select one arrival hub, `FRA`, and clear the others. This keeps the first search small.
+3. With both providers connected, allow cash and awards on both legs. If you connected one provider, select only its payment type. Keep business on the long-haul and economy on the connector.
+4. Run the search and compare **Direct** with **Arrival hub** under **Journeys**.
+5. Check each ticket, the total stops and the connection time before booking anything yourself.
+
+The [RouteMaxx guide](routemaxx-guide.md) has a worked price example and explains the risks of separate tickets.
+
+## Accounts and privacy
+
+- Live searches use your provider credentials. The optional United CSV exercise below works offline without credentials.
+- Cleared stores its data in a local SQLite database.
+- Cleared is designed for one user. Keep it on your own machine and don't expose port 8000 to the internet.
+- Treat databases, CSVs, and backups as private, and don't commit them to Git.
+
+## Optional United inventory import
+
+Skip this section unless you research United upgrades. See the [United hub](united/README.md) for related tools.
 
 This exercise uses a local install with a throwaway database and watch folder. **Never run it against personal data.** Stop any running copy of Cleared first.
 
@@ -120,13 +151,6 @@ Cleared archives imported files automatically, so the CSV leaving the watch fold
 ### 5. Clean up
 
 Stop the server and close its terminal so the exercise variables don't carry over. Then delete the `cleared-exercise` folder from your home directory. Start Cleared from a new terminal for normal use.
-
-## Accounts and privacy
-
-- Accounts are optional. This exercise needs none.
-- Cleared stores its data in a local SQLite database.
-- Cleared is designed for one user. Keep it on your own machine and don't expose port 8000 to the internet.
-- Treat databases, CSVs, and backups as private, and don't commit them to Git.
 
 ## Back up your data
 

@@ -1,6 +1,8 @@
 # Settings and provider setup
 
-This guide helps new users connect optional data providers, test them with little quota, and turn them off again. For installation and a feature overview, start with the [README](../README.md).
+Connect providers here before running live [flight searches](flight-search.md) or [RouteMaxx](routemaxx-guide.md). SerpApi supplies cash fares and Seats.aero supplies awards. Use both for a full comparison. No United account is needed.
+
+This guide also shows how to test providers with little quota and turn them off again. For installation and a feature overview, start with the [README](../README.md).
 
 Cleared is designed for one person on a trusted machine. Do not expose it to the public internet.
 

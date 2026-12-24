@@ -2,7 +2,7 @@
 
 [Back to the README](../README.md)
 
-This guide explains how Cleared reads Seats.aero United upgrade-inventory CSV files, matches them to your flights and decides when two exports can be compared.
+This optional United feature is separate from [multi-airline search](flight-search.md), which needs no CSV file. This guide explains how Cleared reads Seats.aero United upgrade-inventory CSV files, matches them to your flights and decides when two exports can be compared.
 
 Cleared reports what an export contained. It does not query United live, and an inventory count does not guarantee that an upgrade will clear.
 

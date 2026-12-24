@@ -2,7 +2,7 @@
 
 [← Back to the README](../README.md)
 
-Cleared runs on your computer for one user and keeps its records in a local SQLite database. This guide follows a journey from an idea to a completed trip, then shows how to read your points position.
+Cleared runs on your computer for one user and keeps its records in a local SQLite database. This guide covers what happens around a search, from an idea to a completed trip and your points position. To find flights, start with [multi-airline search](flight-search.md) or [RouteMaxx](routemaxx-guide.md). Cleared does not book the trip.
 
 ## Choose the right page
 

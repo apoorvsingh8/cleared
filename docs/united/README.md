@@ -1,6 +1,8 @@
 # United in Cleared
 
-This hub helps you find Cleared's United tools and read what they show. Its fare class material is a local reference dated July 2026 and includes community interpretations. It is not published or endorsed by United.
+These optional tools add United fare class and upgrade research. For cash and award searches across airlines, start with [flight search](../flight-search.md) or [RouteMaxx](../routemaxx-guide.md).
+
+This hub helps you find the United tools and read what they show. Its fare class material is a local reference dated July 2026 and includes community interpretations. It is not published or endorsed by United.
 
 ![United fare class chart](chart.png)
 

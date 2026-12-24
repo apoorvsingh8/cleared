@@ -1,6 +1,8 @@
 # Search, Discover and Upgrades guide
 
-This guide shows you how to choose the right search, compare cash with points, and confirm an offer before you spend anything. For setup and general information, see the [README](../README.md).
+Use **Route** to compare cash fares and awards across airlines and loyalty programs for one route. Use [RouteMaxx](routemaxx-guide.md) when a hub connection on separate tickets might beat a direct option. The Upgrades section is an optional United feature.
+
+Live cash needs SerpApi and live awards need Seats.aero. Connect them in [Settings](settings.md). For setup and general information, see the [README](../README.md).
 
 ![Search results for San Francisco to Frankfurt](search.png)
 

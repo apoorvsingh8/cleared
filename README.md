@@ -1,21 +1,50 @@
 # Cleared
 
-Cleared is a self-hosted, single-user web app for researching United upgrade inventory and flights bookable with points, miles, or cash. It runs on your machine and stores its data in a local SQLite database.
+Cleared is a self-hosted flight search app. Compare cash fares and award flights across airlines and loyalty programs, discover destinations, and watch routes for price changes.
 
-![Today view in Cleared](docs/today.png)
+**RouteMaxx** checks whether you can get a better trip by combining separate tickets. You can fly the long leg on points and pay cash for a short connection, or compare all-cash and all-award options.
+
+[Get started](docs/getting-started.md) · [Search flights](docs/flight-search.md) · [Explore RouteMaxx](docs/routemaxx-guide.md)
+
+![Search results in Cleared](docs/search.png)
+
+Live cash fares need a SerpApi key. Live award flights need a Seats.aero Pro partner key. Add both for the full comparison.
+
+## How RouteMaxx works
+
+RouteMaxx builds one-way journeys from separate tickets. It searches through hubs near your departure airport, near your destination, or both, and each ticket can use cash or points.
+
+For San Francisco to Zurich, it can compare these routes.
+
+| Shape | Route | Tickets |
+| --- | --- | --- |
+| Direct | SFO → ZRH | 1 |
+| Departure hub | SFO → LAX → ZRH | 2 |
+| Arrival hub | SFO → FRA → ZRH | 2 |
+| Both ends | SFO → LAX → FRA → ZRH | 3 |
+
+For example, you could fly to Frankfurt on points and buy a separate ticket to Zurich.
+
+| Ticket | Points | Cash and fees |
+| --- | --- | --- |
+| SFO → FRA, business award | 80,000 | $200 in fees |
+| FRA → ZRH, economy cash fare | 0 | $150 |
+| **Total** | **80,000** | **$350** |
+
+Against a comparable $2,750 cash fare, you spend 80,000 points to save $2,400, or 3 cents per point. Weigh that saving against the extra connection and the risk of missing a separately booked flight.
+
+![RouteMaxx hub settings](docs/routemaxx.png)
+
+- **Quota.** Each added hub can require more provider calls. Review the cost before you search.
+- **Connections.** A delay on one ticket may leave the next one unprotected. Allow extra time, and check baggage and entry rules at each hub.
+
+[Install Cleared](#quick-start) · [Add provider keys](docs/settings.md) · [Search flights](docs/flight-search.md) · [Use RouteMaxx](docs/routemaxx-guide.md)
+
+## Data and safety
+
+Cleared runs on your machine and stores its data in a local SQLite database.
 
 Cleared is a research tool only. It does not book flights, request upgrades, transfer points, or make any other transaction. Confirm price, availability, and program rules with the airline or loyalty program before acting.
-
-## Flying United
-
-[Open the United guides](docs/united/README.md) to look up a fare code, compare cabins or track Premier status.
-
-- **Check upgrade space.** Import United inventory, compare PZ, PN and RN across snapshots, and distinguish an observed zero from a missing observation. [Import and history guide](docs/inventory-guide.md)
-- **Decode a fare.** Read cash, award and upgrade classes side by side. [Fare dictionary](docs/united/dictionary.md) · [Full Expert mode guide](static/guide.md) · [Glossary](static/guide.md#glossary)
-- **Compare ways into Polaris.** Work through PlusPoints, miles, cash and mixed-cabin connections. [Upgrade walkthroughs](docs/united/how-to.md)
-- **Plan requalification.** Compare the PQP and PQF paths and track expiring PlusPoints in Wallet. [Premier status and balances](docs/united/status.md)
-
-![United fare classes in Expert mode](docs/united/expert.png)
 
 ## Documentation
 
@@ -28,7 +57,7 @@ New here? Begin with the getting started guide, then pick the task you need.
 | Find and compare flight options | [Searching for flights](docs/flight-search.md) |
 | Explore routes with RouteMaxx | [RouteMaxx guide](docs/routemaxx-guide.md) |
 | Follow the travel workflow from start to finish | [Planning a trip](docs/travel-workflow.md) |
-| Keep your inventory organized and up to date | [Managing your inventory](docs/inventory-guide.md) |
+| Import optional United upgrade inventory | [Managing your inventory](docs/inventory-guide.md) |
 | Learn how and where data is stored | [Storage and your data](docs/storage.md) |
 | Work on the code and run the tests | [Developer guide](docs/developer-guide.md) |
 
@@ -67,13 +96,15 @@ Removing the named volume deletes the data and settings in it.
 
 ## Workflows
 
+![Today view in Cleared](docs/today.png)
+
 | Area | Use it to |
 | --- | --- |
 | **Today** | Start from the current overview |
 | **Search** | Look up flights in Cash, Award, or Both mode |
 | **Discover** | Explore options without starting from one exact flight |
-| **Upgrades** | Research United upgrade inventory, including the raw inventory view |
 | **RouteMaxx** | Compare mixed itineraries through alternative hubs, with stop limits and history |
+| **Upgrades** | Research United upgrade inventory, including the raw inventory view |
 | **Watching** | Track searches with nightly checks and in-app alerts |
 | **Trips** | Keep track of your trips |
 | **Wallet** | Record your points and miles for use in research |
@@ -90,7 +121,7 @@ Removing the named volume deletes the data and settings in it.
 
 ## Optional data providers
 
-Both providers are optional. Without them, you can still import and research upgrade CSV files offline. Add keys in **Settings** or through environment variables.
+Live cash fares need SerpApi, live awards need Seats.aero, and the full comparison needs both. Without them, you can still import and research upgrade CSV files offline. Add keys in **Settings** or through environment variables.
 
 | Provider | Used for | Environment variable |
 | --- | --- | --- |
@@ -101,7 +132,20 @@ See [Settings and provider setup](docs/settings.md) for credential handling, quo
 
 Use your own keys and follow each provider's current terms, including any limits on personal or noncommercial use. Never share keys, commit them, or include them in screenshots, logs, or issues.
 
-## Import upgrade inventory
+## Optional United tools
+
+You can use Search, Discover and RouteMaxx without a United account or any inventory files.
+
+[Open the United guides](docs/united/README.md) to look up a fare code, compare cabins or track Premier status.
+
+- **Check upgrade space.** Import United inventory, compare PZ, PN and RN across snapshots, and distinguish an observed zero from a missing observation. [Import and history guide](docs/inventory-guide.md)
+- **Decode a fare.** Read cash, award and upgrade classes side by side. [Fare dictionary](docs/united/dictionary.md) · [Full Expert mode guide](static/guide.md) · [Glossary](static/guide.md#glossary)
+- **Compare ways into Polaris.** Work through PlusPoints, miles, cash and mixed-cabin connections. [Upgrade walkthroughs](docs/united/how-to.md)
+- **Plan requalification.** Compare the PQP and PQF paths and track expiring PlusPoints in Wallet. [Premier status and balances](docs/united/status.md)
+
+![United fare classes in Expert mode](docs/united/expert.png)
+
+### Import United upgrade inventory
 
 Cleared reads CSV files that you supply manually, and importing works offline. Files follow this naming pattern, with the fare class at the end:
 
@@ -116,7 +160,7 @@ The supported classes are `IN`, `PN`, `PZ`, `RN`, `XN`, and `ZN`.
 3. To start immediately, select **Scan now**.
 4. Review the results in **Upgrades**.
 
-### Archiving
+#### Archiving
 
 With archiving, source files move to `_ingested` after the database commit succeeds. They can optionally be compressed with gzip, and their modification times are retained.
 
