@@ -97,12 +97,14 @@ Use synthetic data and leave provider credentials out of your shell and developm
 1. Run the unit tests:
 
    ```sh
+   python -m pip install -r requirements.txt pytest playwright
    python -m unittest discover -s tests -v
    ```
 
 2. Read the opening section of `scripts/smoke.py` for its prerequisites, then run it:
 
    ```sh
+   python -m playwright install chromium
    python scripts/smoke.py
    ```
 

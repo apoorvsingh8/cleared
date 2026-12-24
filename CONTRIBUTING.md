@@ -49,6 +49,7 @@ Run these commands from the repository root, in the Python environment that cont
 ### Unit tests
 
 ```sh
+python -m pip install -r requirements.txt pytest playwright
 python -m unittest discover -s tests
 ```
 
