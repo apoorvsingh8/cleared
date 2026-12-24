@@ -1,0 +1,71 @@
+{
+  "_meta": {
+    "description": "United hidden inventory classes exported by the Seats.aero PlusPoints Finder. Priority governs every list, filter, legend and column order in Cleared. Never sort alphabetically.",
+    "verified_on": "2026-07-21",
+    "source_vintage": "policy-current-2026-07-23",
+    "vintage_note": "Instant upgrades at ticketing (Y/B/M) ended Aug 21, 2025; MileagePlus Upgrade Awards went dynamic Nov 24, 2025; award tickets became upgrade-eligible Feb 1, 2026; PlusPoints fixed chart retires ~Feb 2027. Confirmed via convergent trade-press sourcing; united.com unreachable at verification time."
+  },
+  "PZ": {
+    "priority": 1,
+    "label": "Business/first upgrade",
+    "cabin": "business_first",
+    "kind": "upgrade",
+    "audience": "Premier Platinum, 1K",
+    "color_token": "--pz",
+    "tooltip": "Upgrade inventory for Premier Platinum and 1K using PlusPoints or miles. Also feeds Complimentary Premier Upgrades. This is the class that matters for most PlusPoints upgrades."
+  },
+  "IN": {
+    "priority": 2,
+    "label": "Saver business award (elite)",
+    "cabin": "business_first",
+    "kind": "saver_award",
+    "audience": "Platinum, 1K, Global Services",
+    "color_token": "--in",
+    "tooltip": "Enhanced saver business or first award space on United metal, visible only to qualifying elites. United usually releases more seats here than to the general I class. Best award value on the list."
+  },
+  "PN": {
+    "priority": 3,
+    "label": "Global Services upgrade",
+    "cabin": "business_first",
+    "kind": "upgrade",
+    "audience": "Global Services",
+    "color_token": "--pn",
+    "tooltip": "Upgrade inventory for Global Services members. Often more available than PZ, but bookable by far fewer people. (Instant upgrades for 1K on full-fare Y/B/M ended Aug 21, 2025.)"
+  },
+  "RN": {
+    "priority": 4,
+    "label": "Premium Plus upgrade",
+    "cabin": "premium_economy",
+    "kind": "upgrade",
+    "audience": "Platinum, 1K",
+    "color_token": "--rn",
+    "tooltip": "Confirmed upgrades into Premium Plus using PlusPoints or miles. 20 PlusPoints from regular economy."
+  },
+  "XN": {
+    "priority": 5,
+    "label": "Saver economy award (elite)",
+    "cabin": "economy",
+    "kind": "saver_award",
+    "audience": "All elites, most Chase cardholders",
+    "color_token": "--xn",
+    "tooltip": "Enhanced saver economy award space for elites and most United cardholders."
+  },
+  "ZN": {
+    "priority": 6,
+    "label": "Everyday business award (non-elite)",
+    "cabin": "business_first",
+    "kind": "standard_award",
+    "audience": "General public, non-elite",
+    "color_token": "--zn",
+    "deemphasize": true,
+    "tooltip": "Standard everyday business award space for non-elite members, priced at roughly double saver. The elite counterpart is JN. For a Premier member this is rarely the right redemption; treat open ZN mainly as a signal that the cabin is not sold out."
+  },
+  "_not_exported": {
+    "description": "Documented for context. These do not appear in the PNPZ export.",
+    "I":  "Standard saver business. This is the partner redemption bucket. Aeroplan, Turkish, LifeMiles book into I, not IN.",
+    "X":  "Standard saver economy. Same partner role as I.",
+    "JN": "Everyday business award, enhanced inventory for Premier members and Chase co-brand holders. Elite counterpart to ZN.",
+    "YN": "Everyday economy award, elite.",
+    "HN": "Everyday economy award, non-elite."
+  }
+}

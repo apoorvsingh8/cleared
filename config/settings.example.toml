@@ -1,0 +1,38 @@
+# Copy to settings.toml. Add the Seats.aero key only to the local settings file.
+
+[app]
+port = 8000
+container_max_width = 1280
+
+[ingest]
+watch_dir = "~/Downloads/upgrades"
+batch_window_seconds = 90
+debounce_seconds = 3
+auto_ingest_on_startup = false
+
+[seatsaero]
+api_key = ""
+base_url = "https://seats.aero/partnerapi"
+cache_ttl_hours = 6
+daily_quota = 1000
+backoff_below_remaining = 50
+sources = ["aeromexico", "aeroplan", "alaska", "american", "azul", "copa", "delta", "emirates", "ethiopian", "etihad", "finnair", "flyingblue", "gol", "jetblue", "lifemiles", "lufthansa", "qantas", "qatar", "sas", "saudia", "singapore", "turkish", "united", "virginatlantic", "virginaustralia"]
+# Non-commercial use only. Use your own credentials and keep the server on localhost.
+
+[display]
+fresh_only_hours = 24
+row_density = "comfortable"
+default_date_window_days = 90
+
+[valuation]
+default_cpp = 1.5
+personal_threshold_min_redemptions = 5
+
+[serpapi]
+api_key = ""            # or CLEARED_SERPAPI_KEY in the environment
+home_airport = "SFO"
+
+[storage]
+database_mib = 4096
+archive_mib = 1024
+reserve_mib = 1024

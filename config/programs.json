@@ -1,0 +1,80 @@
+{
+  "_meta": {
+    "description": "Loyalty and transferable currency reference. expiry_months is months of inactivity before balances expire; null means no expiry. Rows marked verify:true are Claude's best understanding and should be confirmed against the program's own terms before being relied on.",
+    "captured_on": "2026-07-21"
+  },
+  "united": {
+    "name": "United MileagePlus", "kind": "airline", "alliance": "star",
+    "seatsaero_source": "united", "expiry_months": null, "activity_resets_clock": false,
+    "transfer_increment": null, "verify": false,
+    "notes": "United miles do not expire."
+  },
+  "lufthansa": {
+    "name": "Lufthansa Miles & More", "kind": "airline", "alliance": "star",
+    "seatsaero_source": "lufthansa", "expiry_months": 36, "activity_resets_clock": false,
+    "transfer_increment": null, "verify": true,
+    "notes": "Miles generally expire 36 months after earning. Status holders and M&M credit card holders may be exempt. Verify."
+  },
+  "aeroplan": {
+    "name": "Air Canada Aeroplan", "kind": "airline", "alliance": "star",
+    "seatsaero_source": "aeroplan", "expiry_months": 18, "activity_resets_clock": true,
+    "transfer_increment": null, "verify": true
+  },
+  "turkish": {
+    "name": "Turkish Miles&Smiles", "kind": "airline", "alliance": "star",
+    "seatsaero_source": "turkish", "expiry_months": null, "activity_resets_clock": false,
+    "transfer_increment": null, "verify": true,
+    "notes": "Seats.aero returns NO taxes for this source. Always set taxes_known = 0."
+  },
+  "singapore": {
+    "name": "Singapore KrisFlyer", "kind": "airline", "alliance": "star",
+    "seatsaero_source": "singapore", "expiry_months": 36, "activity_resets_clock": false,
+    "transfer_increment": null, "verify": true,
+    "notes": "Hard 3-year expiry, not inactivity-based. Seats.aero returns NO taxes for this source."
+  },
+  "avianca": {
+    "name": "Avianca LifeMiles", "kind": "airline", "alliance": "star",
+    "seatsaero_source": "lifemiles", "expiry_months": 12, "activity_resets_clock": true,
+    "transfer_increment": null, "verify": true,
+    "notes": "Most frequently bonused Star Alliance target from Amex MR. Watch for transfer bonuses."
+  },
+  "amex_mr": {
+    "name": "American Express Membership Rewards", "kind": "transferable", "alliance": null,
+    "seatsaero_source": null, "expiry_months": null, "activity_resets_clock": false,
+    "transfer_increment": 1000, "verify": false,
+    "notes": "No expiry while at least one MR-earning card remains open."
+  },
+  "chase_ur": {
+    "name": "Chase Ultimate Rewards", "kind": "transferable", "alliance": null,
+    "seatsaero_source": null, "expiry_months": null, "activity_resets_clock": false,
+    "transfer_increment": 1000, "verify": false,
+    "notes": "No expiry while an eligible card remains open. Only transferable currency with a direct 1:1 path to United."
+  },
+  "citi_typ": {
+    "name": "Citi ThankYou Rewards", "kind": "transferable", "alliance": null,
+    "seatsaero_source": null, "expiry_months": null, "activity_resets_clock": false,
+    "transfer_increment": 1000, "verify": true
+  },
+  "capital_one": {
+    "name": "Capital One Miles", "kind": "transferable", "alliance": null,
+    "seatsaero_source": null, "expiry_months": null, "activity_resets_clock": false,
+    "transfer_increment": 1000, "verify": true
+  },
+  "bilt": {
+    "name": "Bilt Rewards", "kind": "transferable", "alliance": null,
+    "seatsaero_source": null, "expiry_months": null, "activity_resets_clock": false,
+    "transfer_increment": 1000, "verify": true
+  },
+  "bonvoy": {
+    "name": "Marriott Bonvoy", "kind": "hotel", "alliance": null,
+    "seatsaero_source": null, "expiry_months": 24, "activity_resets_clock": true,
+    "transfer_increment": 3000, "verify": true,
+    "notes": "Transfers to airlines in 60k blocks yield a 5k bonus. Verify current terms."
+  },
+  "pluspoints": {
+    "name": "United PlusPoints", "kind": "upgrade_currency", "alliance": "star",
+    "seatsaero_source": null, "expiry_months": null, "activity_resets_clock": false,
+    "transfer_increment": null, "verify": false,
+    "notes": "Fixed annual expiry on 31 January regardless of activity."
+  }
+}

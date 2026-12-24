@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "description": "Static FX rates for converting non-USD award taxes (e.g. Aeroplan bills CAD) into USD. Values are NATIVE->USD multipliers: usd_amount = native_amount * rate[native]. Scraped once from Frankfurter (free, ECB daily reference rates, no key). Refresh by hand periodically; rates drift ~1-2%/month. On any non-USD tax, convert at the provider edge then keep USD downstream (preserves the dollars-vs-cents discipline). If a currency is missing, fall back to summing at face value and label it, never invent a rate.",
+    "base": "USD",
+    "direction": "native_to_usd",
+    "source": "Frankfurter / ECB reference rates",
+    "rate_date": "2026-07-21",
+    "last_updated": "2026-07-21",
+    "refresh": "manual"
+  },
+  "rates": {
+    "AUD": 0.701508,
+    "BRL": 0.196874,
+    "CAD": 0.710581,
+    "CHF": 1.233182,
+    "CNY": 0.147796,
+    "DKK": 0.152737,
+    "EUR": 1.1418,
+    "GBP": 1.340069,
+    "HKD": 0.12754,
+    "INR": 0.010392,
+    "JPY": 0.006145,
+    "MXN": 0.05749,
+    "NOK": 0.103923,
+    "NZD": 0.584556,
+    "SEK": 0.103344,
+    "SGD": 0.774954,
+    "THB": 0.029704,
+    "TRY": 0.021193,
+    "USD": 1.0,
+    "ZAR": 0.060811
+  },
+  "_schema": {
+    "rates": "map of ISO-4217 currency code -> multiplier such that usd = native * multiplier. USD is 1.0.",
+    "usage": "tax_usd = round(tax_native * rates[tax_currency], 2). Convert ONCE, at the provider edge. Display both: converted USD and original billed currency."
+  }
+}

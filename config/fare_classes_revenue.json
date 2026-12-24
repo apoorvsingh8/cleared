@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "description": "United revenue booking classes by cabin, ordered high to low, with PlusPoints upgrade costs. Class A appears under both first and premium_plus: resolve by the segment's selected cabin, never by the letter alone.",
+    "verified_on": "2026-07-21",
+    "source_vintage": "policy-current-2026-07-23",
+    "vintage_note": "PlusPoints upgrade_rules (40/80 PP) remain fixed until the ~Feb 2027 move to dynamic pricing. Instant upgrades at ticketing on Y/B/M ended Aug 21, 2025 and were never encoded here."
+  },
+  "first": {
+    "label": "First (2-cabin domestic)",
+    "classes": ["F", "A"],
+    "upgrade_rules": []
+  },
+  "business": {
+    "label": "Business / Polaris",
+    "classes": ["J", "C", "D", "Z", "P"],
+    "upgrade_rules": []
+  },
+  "premium_plus": {
+    "label": "Premium Plus",
+    "classes": ["O", "A", "R"],
+    "upgrade_rules": [
+      { "classes": ["O","A","R"], "to": "business", "target_class": "PZ", "pluspoints": 30, "label": "Polaris" }
+    ]
+  },
+  "economy": {
+    "label": "Economy",
+    "classes": ["Y","B","M","E","U","H","Q","V","W","S","T","L","K","G","N"],
+    "upgrade_rules": [
+      { "classes": ["Y","B","M","E","U","H","Q","V","W"], "to": "business", "target_class": "PZ", "pluspoints": 40, "label": "Polaris" },
+      { "classes": ["S","T","L","K","G"], "to": "business", "target_class": "PZ", "pluspoints": 80, "label": "Polaris" },
+      { "classes": ["Y","B","M","E","U","H","Q","V","W","S","T","L","K","G"], "to": "premium_plus", "target_class": "RN", "pluspoints": 20, "label": "Premium Plus" },
+      { "classes": ["N"], "eligible": false, "note": "Basic Economy is not eligible for any upgrade" }
+    ]
+  }
+}

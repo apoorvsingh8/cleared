@@ -1,0 +1,26 @@
+name: cleared
+
+services:
+  cleared:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      CLEARED_SETTINGS_PATH: /app/data/settings.toml
+      CLEARED_WATCH_DIR: /imports
+    volumes:
+      - cleared-data:/app/data
+      - type: bind
+        source: ./imports
+        target: /imports
+        bind:
+          create_host_path: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  cleared-data:

@@ -1,0 +1,21 @@
+{
+  "UA": { "name": "United Airlines",     "alliance": "star",     "publishes_upgrade_inventory": true },
+  "LH": { "name": "Lufthansa",           "alliance": "star",     "publishes_upgrade_inventory": false },
+  "LX": { "name": "SWISS",               "alliance": "star",     "publishes_upgrade_inventory": false },
+  "OS": { "name": "Austrian Airlines",   "alliance": "star",     "publishes_upgrade_inventory": false },
+  "SN": { "name": "Brussels Airlines",   "alliance": "star",     "publishes_upgrade_inventory": false },
+  "AC": { "name": "Air Canada",          "alliance": "star",     "publishes_upgrade_inventory": false },
+  "NH": { "name": "ANA",                 "alliance": "star",     "publishes_upgrade_inventory": false },
+  "SQ": { "name": "Singapore Airlines",  "alliance": "star",     "publishes_upgrade_inventory": false },
+  "TK": { "name": "Turkish Airlines",    "alliance": "star",     "publishes_upgrade_inventory": false },
+  "TP": { "name": "TAP Air Portugal",    "alliance": "star",     "publishes_upgrade_inventory": false },
+  "LO": { "name": "LOT Polish Airlines", "alliance": "star",     "publishes_upgrade_inventory": false },
+  "A3": { "name": "Aegean Airlines",     "alliance": "star",     "publishes_upgrade_inventory": false },
+  "BR": { "name": "EVA Air",             "alliance": "star",     "publishes_upgrade_inventory": false },
+  "AV": { "name": "Avianca",             "alliance": "star",     "publishes_upgrade_inventory": false },
+  "ET": { "name": "Ethiopian Airlines",  "alliance": "star",     "publishes_upgrade_inventory": false },
+  "AZ": { "name": "ITA Airways",         "alliance": "skyteam",  "publishes_upgrade_inventory": false },
+  "AF": { "name": "Air France",          "alliance": "skyteam",  "publishes_upgrade_inventory": false },
+  "KL": { "name": "KLM",                 "alliance": "skyteam",  "publishes_upgrade_inventory": false },
+  "_default": { "name": "Unknown carrier", "alliance": null, "publishes_upgrade_inventory": false }
+}

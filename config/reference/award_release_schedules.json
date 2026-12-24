@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "description": "Per-program typical award-release timing. Powers pattern facts and the PZ/upgrade-waitlist timing signal. STATIC to start; the app should self-correct these from its own accumulated snapshots over time (compare observed first-seen timing vs the estimate and refine). Treat as estimates, label as such.",
+    "last_updated": "2026-07-15",
+    "self_correcting": true
+  },
+  "schedules": {
+    "united": {
+      "schedule_open_days": 337,
+      "saver_release_note": "Saver space at schedule open (~T-337) and sporadic closer in; PlusPoint/PZ upgrade space mostly inside T-10.",
+      "upgrade_pz_window_days": 10
+    },
+    "aeroplan": {
+      "schedule_open_days": 355,
+      "saver_release_note": "Partner (e.g. SWISS, LH) business often released ~1-3 days before departure and at schedule open."
+    },
+    "lufthansa": {
+      "schedule_open_days": 360,
+      "saver_release_note": "LH first/business partner space frequently opens ~T-14 and again very close in."
+    },
+    "flyingblue": {
+      "schedule_open_days": 360,
+      "saver_release_note": "Rolling; promo awards monthly."
+    }
+  },
+  "_schema": {
+    "program_key": {
+      "schedule_open_days": "days before departure the schedule opens for booking",
+      "saver_release_note": "human-readable pattern used in pattern facts",
+      "upgrade_pz_window_days": "optional: typical days-out when UA PZ/PN upgrade space appears"
+    }
+  }
+}

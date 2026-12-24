@@ -1,0 +1,42 @@
+{
+ "_meta": {
+  "description": "Static transfer bonuses from flexible currencies (Amex MR, Chase UR, Cap One, Bilt, Citi) to airline/hotel programs. Hand-maintained. Every consumer MUST surface last_updated so a stale bonus reads as stale. cpp stays raw unless the cpp_shows_bonus Display toggle is on (labelled, display-only).",
+  "last_updated": "2026-07-22",
+  "refresh": "manual",
+  "companion_file": "config/transfer_bonuses.json is a DIFFERENT file by design: points.credit capture with issuer->program ratios/increments that drives Wallet transfer-path math. Different id namespace (virginatlantic here vs virgin_atlantic there) and bonus_pct UNITS (integer percent HERE, fraction THERE). Do not merge; when editing either file run the drift check: GET /api/enrichment/bonus-cross-check (enrichment.bonus_files_cross_check)."
+ },
+ "bonuses": [
+  {
+   "from": "amex_mr",
+   "to": "aeroplan",
+   "bonus_pct": 30,
+   "starts": "2026-07-01",
+   "ends": "2026-08-31",
+   "note": "Transfer 1000 MR -> 1300 Aeroplan"
+  },
+  {
+   "from": "chase_ur",
+   "to": "flyingblue",
+   "bonus_pct": 25,
+   "starts": "2026-07-10",
+   "ends": "2026-08-15",
+   "note": ""
+  },
+  {
+   "from": "amex_mr",
+   "to": "virginatlantic",
+   "bonus_pct": 30,
+   "starts": "2026-06-01",
+   "ends": "2026-07-31",
+   "note": "v1.2 cross-check correction: was 20 (stale as of 2026-07-15). The companion Wallet file's newer 2026-07-21 points.credit capture shows 30% and both windows are live; corrected 20->30 (value only, integer-percent units preserved)."
+  }
+ ],
+ "_schema": {
+  "from": "flexible currency id (amex_mr | chase_ur | capital_one | bilt | citi_typ)",
+  "to": "program id matching Seats.aero source ids (aeroplan, flyingblue, ...)",
+  "bonus_pct": "integer percent bonus",
+  "starts": "YYYY-MM-DD",
+  "ends": "YYYY-MM-DD (a bonus is 'live' if today is within [starts, ends])",
+  "note": "optional free text"
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "description": "Static transfer graph. ratio is partner points received per 1 point sent. Not exhaustive: focused on Star Alliance targets. Verify ratios before any transfer.",
+    "captured_on": "2026-07-21"
+  },
+  "partners": [
+    { "from": "chase_ur", "to": "united",     "ratio": 1.0, "transfer_time": "instant",   "minimum": 1000, "note": "Only direct path to United miles." },
+    { "from": "chase_ur", "to": "aeroplan",   "ratio": 1.0, "transfer_time": "instant",   "minimum": 1000 },
+    { "from": "chase_ur", "to": "singapore",  "ratio": 1.0, "transfer_time": "1-2 days",  "minimum": 1000 },
+
+    { "from": "amex_mr",  "to": "aeroplan",   "ratio": 1.0, "transfer_time": "instant",   "minimum": 1000 },
+    { "from": "amex_mr",  "to": "avianca",    "ratio": 1.0, "transfer_time": "instant",   "minimum": 1000, "note": "Most frequently bonused Star target from Amex." },
+    { "from": "amex_mr",  "to": "singapore",  "ratio": 1.0, "transfer_time": "1-2 days",  "minimum": 1000 },
+    { "from": "amex_mr",  "to": "ana",        "ratio": 1.0, "transfer_time": "2-3 days",  "minimum": 1000 },
+
+    { "from": "citi_typ", "to": "avianca",    "ratio": 1.0, "transfer_time": "instant",   "minimum": 1000 },
+    { "from": "citi_typ", "to": "singapore",  "ratio": 1.0, "transfer_time": "1-2 days",  "minimum": 1000 },
+    { "from": "citi_typ", "to": "turkish",    "ratio": 1.0, "transfer_time": "1-2 days",  "minimum": 1000 },
+
+    { "from": "capital_one", "to": "avianca",   "ratio": 1.0,  "transfer_time": "instant",  "minimum": 1000 },
+    { "from": "capital_one", "to": "aeroplan",  "ratio": 1.0,  "transfer_time": "instant",  "minimum": 1000 },
+    { "from": "capital_one", "to": "turkish",   "ratio": 1.0,  "transfer_time": "1-2 days", "minimum": 1000 },
+    { "from": "capital_one", "to": "eva",       "ratio": 0.75, "transfer_time": "1-2 days", "minimum": 1000, "note": "Base 2:1.5." },
+
+    { "from": "bilt",     "to": "avianca",    "ratio": 1.0, "transfer_time": "instant",   "minimum": 1000 },
+    { "from": "bilt",     "to": "aeroplan",   "ratio": 1.0, "transfer_time": "instant",   "minimum": 1000 },
+    { "from": "bilt",     "to": "turkish",    "ratio": 1.0, "transfer_time": "1-2 days",  "minimum": 1000 },
+
+    { "from": "bonvoy",   "to": "united",     "ratio": 0.3333, "transfer_time": "up to 7 days", "minimum": 3000, "note": "3:1. 60k transferred yields 25k + 5k bonus." },
+    { "from": "bonvoy",   "to": "aeroplan",   "ratio": 0.3333, "transfer_time": "up to 7 days", "minimum": 3000 }
+  ]
+}

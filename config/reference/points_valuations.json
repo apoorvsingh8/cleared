@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "description": "Maintained cents-per-point valuations per program/currency. Drives Wallet net position and any 'value' math. Label the basis wherever a valuation-derived number shows ('at 1.4c/pt'). These are baseline estimates; the user can override in Settings later.",
+    "last_updated": "2026-07-15",
+    "basis": "conservative redemption value, not aspirational"
+  },
+  "valuations": {
+    "united": 1.3,
+    "aeroplan": 1.5,
+    "flyingblue": 1.3,
+    "lufthansa": 1.4,
+    "turkish": 1.6,
+    "alaska": 1.5,
+    "american": 1.5,
+    "virginatlantic": 1.4,
+    "singapore": 1.4,
+    "qatar": 1.4,
+    "amex_mr": 1.6,
+    "chase_ur": 1.6,
+    "capital_one": 1.4,
+    "bilt": 1.5,
+    "marriott_bonvoy": 0.7
+  },
+  "_schema": {
+    "key": "program or currency id",
+    "value": "cents per point (float). e.g. 1.3 means 1 point = 1.3 cents"
+  }
+}

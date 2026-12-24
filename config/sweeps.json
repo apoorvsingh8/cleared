@@ -1,0 +1,14 @@
+{
+  "_meta": {
+    "description": "One data-driven nightly continent sweep per Seats.aero program.",
+    "captured_on": "2026-07-21"
+  },
+  "sweeps": [
+    {"source": "united", "origin_region": "Europe", "destination_region": "North America", "cabin": "business"},
+    {"source": "lufthansa", "origin_region": "Europe", "destination_region": "North America", "cabin": "business"},
+    {"source": "aeroplan", "origin_region": "Europe", "destination_region": "North America", "cabin": "business"},
+    {"source": "turkish", "origin_region": "Europe", "destination_region": "North America", "cabin": "business"},
+    {"source": "singapore", "origin_region": "Europe", "destination_region": "North America", "cabin": "business"},
+    {"source": "lifemiles", "origin_region": "Europe", "destination_region": "North America", "cabin": "business"}
+  ]
+}

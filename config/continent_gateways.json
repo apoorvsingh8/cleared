@@ -1,0 +1,13 @@
+{
+  "note": "Static intercontinental gateway list per continent, used as the 'gateway status' factor in RouteMaxx trunk-hub ranking. The OTHER factor is proximity to the true origin, computed from OpenFlights airport coordinates (free math, no API). A hub's candidate score = f(proximity, is_gateway). This list barely changes year to year; refresh manually if needed. Not exhaustive — it names the primary long-haul gateways travellers realistically position through.",
+  "gateways": {
+    "europe": ["LHR","CDG","FRA","AMS","MAD","IST","ZRH","MUC","BCN","FCO","LIS","VIE","CPH","ARN","DUB","MAN","BRU","GVA"],
+    "north_america": ["JFK","EWR","BOS","IAD","ORD","DFW","LAX","SFO","SEA","ATL","MIA","YYZ","YVR","YUL","IAH","DEN"],
+    "south_america": ["GRU","EZE","BOG","LIM","SCL","GIG","PTY","UIO"],
+    "asia": ["HND","NRT","ICN","PVG","PEK","HKG","SIN","BKK","KUL","TPE","CAN","DEL","BOM"],
+    "middle_east": ["DXB","DOH","AUH","IST","TLV","RUH","JED"],
+    "africa": ["JNB","CPT","CAI","ADD","NBO","CMN","LOS"],
+    "oceania": ["SYD","MEL","BNE","AKL","PER"]
+  },
+  "continent_of_airport_hint": "Determine an airport's continent from its coordinates (OpenFlights) or a country->continent map. RouteMaxx needs: (1) which continent the true origin is on, to pick that continent's gateway list; (2) proximity from the origin to each gateway. Both are local computations."
+}

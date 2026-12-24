@@ -1,0 +1,137 @@
+/* Cleared design tokens — redesign v2 (graphite + amber).
+   The only source file with literal colour values. rgba(), shadows, and the
+   primary-button gradient are permitted here by the v2 spec §0, which
+   supersedes the old no-rgba/no-shadow rules. */
+
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/InterVariable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Commit Mono";
+  src: url("fonts/CommitMono-400-Regular.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Commit Mono";
+  src: url("fonts/CommitMono-700-Regular.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  /* ---------------------------------------------------------- foundation */
+  --bg: #0B0D10;
+  --surface-1: #14171C;
+  --surface-2: #1C2027;
+  --surface-3: #252A32;
+  --border: #2E343D;
+  --border-strong: #3D454F;
+
+  /* ---------------------------------------------------------------- text */
+  --text-hi: #F4F6F8;
+  --text: #C7CDD6;
+  --text-dim: #8A93A0;
+  /* Spec draft was #5C646F (3.0:1 on surface-1). Raised to clear the 4.5:1
+     floor the same spec demands; still clearly below --text-dim. */
+  --text-faint: #7E8894;
+
+  /* ------------------------------------------------------------- primary */
+  /* --primary and --pz share amber BY DESIGN: the brand's "cleared" moment
+     is the business-upgrade signal. They never compete because they live in
+     different component types — --primary appears only as filled buttons,
+     the active-nav bar, and focus rings; --pz appears only as a data chip
+     or data numeral. Do not "fix" this by splitting the hue. */
+  --primary: #FFB23E;
+  --primary-hi: #FFC768;
+  --primary-lo: #F0A028;
+  --on-primary: #1A1206;
+
+  /* ------------------------------------------ data + semantic (fare hues) */
+  --pz: #FFB23E;   /* business upgrade — the important one */
+  --in: #34E29B;   /* saver business award */
+  --pn: #B58CFF;   /* Global Services upgrade */
+  --rn: #40CBFF;   /* Premium Plus upgrade */
+  --xn: #8595A8;   /* saver economy */
+  /* Spec draft was #566175 (2.9:1 on surface-1). Raised so chip text clears
+     4.5:1 even on a hovered surface-2 row (with the 10% tint below); stays
+     the least-emphatic class through desaturation, not darkness. */
+  --zn: #8093B3;   /* everyday award — dimmest, least useful */
+  --pos: #34E29B;
+  --neg: #FF5C74;
+  --warn: #FFB23E;
+  --info: #40CBFF;
+
+  /* RouteMaxx 2.0 hub categories. On surface-1: dep 6.98:1, arr 8.56:1;
+     on the .18 tints below the same text stays ≥5.1:1 (spec §8). */
+  --dep: #B58CFF;  /* departure hubs — near the origin */
+  --arr: #FF8FC7;  /* arrival hubs — near the destination */
+  --dep-tint: rgba(181, 140, 255, .18);
+  --arr-tint: rgba(255, 143, 199, .18);
+
+  /* 16% tint fills for data chips (over surface-1). */
+  --pz-tint: rgba(255, 178, 62, .16);
+  --in-tint: rgba(52, 226, 155, .16);
+  --pn-tint: rgba(181, 140, 255, .16);
+  --rn-tint: rgba(64, 203, 255, .16);
+  /* .10/.14 not .16: keeps chip text ≥4.5:1 even on a hovered surface-2 row */
+  --xn-tint: rgba(133, 149, 168, .10);
+  /* .10 not .16: the lighter fill would drop zn-on-tint below 4.5:1 */
+  --zn-tint: rgba(128, 147, 179, .10);
+  --pos-tint: rgba(52, 226, 155, .16);
+  --neg-tint: rgba(255, 92, 116, .14);
+  --warn-tint: rgba(255, 178, 62, .16);
+
+  /* ----------------------------------------------------------- elevation */
+  --elev-1: 0 1px 2px rgba(0, 0, 0, .4);
+  --elev-2: 0 4px 12px rgba(0, 0, 0, .5);
+  --elev-3: 0 12px 32px rgba(0, 0, 0, .6);
+
+  /* --------------------------------------------------------------- shape */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --cap-h: 3px;           /* hat cap: square top, rounded bottom */
+
+  /* ---------------------------------------------------------- typography */
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: "Commit Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --t-display: 700 40px/44px var(--sans);
+  --t-h1: 700 28px/34px var(--sans);
+  --t-h2: 600 22px/28px var(--sans);
+  --t-h3: 600 18px/24px var(--sans);
+  --t-body: 400 15px/22px var(--sans);
+  --t-body-strong: 600 15px/22px var(--sans);
+  --t-label: 600 12px/16px var(--sans);       /* +0.06em, uppercase */
+  --t-caption: 400 13px/18px var(--sans);
+  --t-data-lg: 600 32px/36px var(--mono);
+  --t-data-md: 500 18px/22px var(--mono);
+  --t-data-sm: 500 13px/16px var(--mono);
+  --track-label: .06em;
+
+  /* ------------------------------------------------------------- spacing */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-7: 32px;
+  --s-8: 40px;
+  --s-9: 48px;
+  --s-10: 64px;
+
+  /* -------------------------------------------------------------- motion */
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --d-hover: 130ms;
+  --d-panel: 180ms;
+}

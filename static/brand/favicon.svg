@@ -1,0 +1,8 @@
+<?xml-stylesheet type="text/css" href="../tokens.css"?>
+<svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="20" height="20" rx="6"
+        fill="none" stroke="var(--text)" stroke-width="1.3"/>
+  <path d="M6.5 15 L11 8.6 L15.5 15"
+        fill="none" stroke="var(--pz)" stroke-width="2.7"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
